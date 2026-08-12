@@ -524,8 +524,33 @@ img {
 .project-info p {
     color: var(--text-gray);
     font-size: 0.85rem;
+    margin-bottom: 0.75rem;
+}
+
+.project-features {
+    list-style: none;
+    padding-left: 0;
     margin-bottom: 1rem;
     flex-grow: 1;
+}
+
+.project-features li {
+    font-size: 0.82rem;
+    color: var(--text-gray);
+    position: relative;
+    padding-left: 1.1rem;
+    margin-bottom: 0.35rem;
+    line-height: 1.4;
+}
+
+.project-features li::before {
+    content: "•";
+    color: var(--primary-color);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+    font-size: 1rem;
+    line-height: 1;
 }
 
 .project-tags {
